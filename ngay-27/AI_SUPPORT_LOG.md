@@ -13,3 +13,4 @@ Ghi việc nào AI làm, việc nào bạn làm, và bạn kiểm lại thế n�
 | Viết 5 luật, guardrail, 3 cổng | AI viết, commit trước khi mở Khối 2 | Phiên AI khác red-team 14 điểm. Bắt được lỗi số học: trần 64.000 ÷ 99.000 ≈ 0,646 vẫn đỏ theo ngưỡng 0,64, nên đổi thành 14.700đ mỗi tuần. Nhận thêm: tuần Tết làm hỏng số D60, mã giảm giá làm đẹp mọi đèn, nhắn hàng loạt để lách Luật 1 |
 | Gợi ý bị từ chối ở bước luật | AI | Luật 1 chỉ cắt một nửa quảng cáo: từ chối, vì dưới 83,1% thì mỗi khách mua thêm là lỗ. Luật 3 chạy ngay sau một đợt: từ chối, vì với 500 lượt cài, sai số khoảng ±0,6 điểm % quanh mức 2,1% |
 | Tô màu bằng Khối 2, chọn luật chạy đầu tiên | AI | Tính bằng Python, theo ngưỡng ở commit `99aea82`. Không sửa ngưỡng nào sau khi thấy số: không đèn nào xanh |
+| Kiểm lại bài sau khi AI viết xong | Huy | Huy tự kiểm lại bài ngày 14/12/2026, sau khi đã push. Không sửa thêm ngưỡng, luật hay màu nào |
