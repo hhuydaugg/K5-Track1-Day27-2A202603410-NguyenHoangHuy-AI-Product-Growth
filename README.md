@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Giữ chân D30 → D60 đang ĐỎ ở đợt mới nhất: Đợt 3, sau chiến dịch quảng cáo lớn, chỉ giữ được 65% số người của tuần 4 khi tới tuần 6, trong khi Đợt 1 và 2 giữ khoảng 94%.
+- Luật chạy đầu tiên: Luật 2, vì 61 người dùng nặng nhất (10% của 610 người trả tiền) tốn 0,86 giá gói cho tiền AI, vượt ngưỡng 0,64; giới hạn mức dùng của họ cũng đủ kéo tổng tiền AI từ 0,655 doanh thu về dưới ngưỡng đỏ.
+- Tôi sẽ KHÔNG: tăng giá cả 610 người để bù cho 61 người dùng nặng, và không tăng ngân sách quảng cáo khi thời gian hoàn vốn đang là 12,3 tháng, gấp đôi mục tiêu 6 tháng.
