@@ -4,8 +4,8 @@ Cách làm: [docs/07](../docs/07-tram-5-cong-va-dashboard.md). **Chỉ tô màu 
 
 Màu viết HOA: `XANH`, `VÀNG`, `ĐỎ`, hoặc `XÁM` khi chưa tính được từ Khối 2 (chỉ số XÁM phải có trong mục "Chưa đo được"). Giữ nguyên chữ trước dấu `:` và tiêu đề cột để script đọc được. Cả trang phải vừa một trang.
 
-- Sản phẩm: <!-- TODO: tên sản phẩm -->
-- Loại: <!-- TODO: B2C / B2B / B2B2C, khớp 1-model.md -->
+- Sản phẩm: Keeply · app AI nghe cuộc họp và viết biên bản
+- Loại: B2C
 - Cập nhật: <!-- TODO: dd/mm/yyyy -->
 - ĐÈN BẬT TRƯỚC: <!-- TODO: id · tên · hiện <số> · <MÀU> -->
 
@@ -39,11 +39,11 @@ Mỗi cổng đúng **một** chỉ số gác cổng, một ngưỡng có số, 
 
 | Cổng | Chỉ số | Ngưỡng | Bằng chứng | Nếu trượt |
 |---|---|---|---|---|
-| Ngày 30 | <!-- TODO --> | <!-- TODO --> | <!-- TODO --> | <!-- TODO: FIX / PIVOT / KILL + việc gì --> |
-| Ngày 60 | <!-- TODO --> | <!-- TODO --> | <!-- TODO --> | <!-- TODO --> |
-| Ngày 90 | <!-- TODO --> | <!-- TODO --> | <!-- TODO --> | <!-- TODO --> |
+| Ngày 30 (13/01/2027) | L2 · Biên bản có ích trong 24 giờ đầu | Có số của 2 đợt tuần, mỗi đợt ≥ 200 tài khoản mới, và đã chốt ngưỡng. Cổng học: người mới có làm được việc thật ngay ngày đầu không? | Bảng L2 theo đợt, xuất từ bảng sự kiện, và commit cập nhật `3-thresholds.md` | FIX một lần: gắn lại sự kiện đo trong 14 ngày |
+| Ngày 60 (12/02/2027) | L1 · Giữ chân D30 → D60 | ≥ 83,1% ở 2 đợt đủ 60 ngày trước tuần Tết | Bảng giữ chân theo đợt, chốt ngày 31/01/2027 | FIX một lần, 30 ngày, theo Luật 1. Đo lại vẫn trượt thì PIVOT sang bán theo cuộc họp thay cho gói tháng |
+| Ngày 90 (14/03/2027) | O2 · Tỷ lệ huỷ gói mỗi tháng | ≤ 16,9%, trung bình tháng 1 và tháng 2/2027, trên ít nhất 100 người trả tiền | Báo cáo gia hạn của cổng thanh toán, chốt ngày 08/02 và 08/03/2027 | KILL: dừng bán gói tháng cho cá nhân |
 
-- KILL CRITERIA: <!-- TODO: một câu, có số, có ngày (dd/mm/yyyy) -->
+- KILL CRITERIA: Ngày 14/03/2027, nếu O2 trung bình của tháng 1 và tháng 2/2027 trên 16,9% hoặc vẫn chưa có đủ 100 người trả tiền, Keeply dừng bán gói tháng 99.000đ cho cá nhân và dừng toàn bộ quảng cáo.
 
 ## Chưa đo được
 
